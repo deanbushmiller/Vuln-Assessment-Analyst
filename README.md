@@ -36,12 +36,11 @@ Only https://expsec.us, the 15 mailboxes on its company directory and the EXPSEC
 
 | Path | What it is |
 |---|---|
-| `ARTIFACTS/LAB-ART-scan-A-metasploit-services.pdf` | Scan A for Lab 08: the Metasploit `services` table |
-| `ARTIFACTS/LAB-ART-scan-B-nmap-sS-A-full.pdf` | Scan B for Lab 08: full `nmap -sS -A` of 10.0.0.10 and 10.0.0.21 |
-| `ARTIFACTS/LAB-ART-CVE-report-10.0.0.10.pdf`, `…10.0.0.21.pdf` | Scan C (optional): Greenbone/OpenVAS reports |
-| `ARTIFACTS/Logs/` | Windows event logs from 10.0.0.21, for practice after class |
-| `ARTIFACTS/users.txt` | The cleaned username list Dean's demos use |
-| `Mindmaps/VULN-A-5hr-2027.mmap` | The class map (MindManager) |
+| [`ARTIFACTS/LAB-ART-scan-A-metasploit-services.pdf`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/blob/master/ARTIFACTS/LAB-ART-scan-A-metasploit-services.pdf) | Scan A for Lab 08: the Metasploit `services` table |
+| [`ARTIFACTS/LAB-ART-scan-B-nmap-sS-A-full.pdf`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/blob/master/ARTIFACTS/LAB-ART-scan-B-nmap-sS-A-full.pdf) | Scan B for Lab 08: full `nmap -sS -A` of 10.0.0.10 and 10.0.0.21 |
+| [`ARTIFACTS/LAB-ART-CVE-report-10.0.0.10.pdf`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/blob/master/ARTIFACTS/LAB-ART-CVE-report-10.0.0.10.pdf), [`…10.0.0.21.pdf`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/blob/master/ARTIFACTS/LAB-ART-CVE-report-10.0.0.21.pdf) | Scan C (optional): Greenbone/OpenVAS reports |
+| [`ARTIFACTS/Logs/`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/tree/master/ARTIFACTS/Logs) | Windows event logs from 10.0.0.21, for practice after class |
+| [`ARTIFACTS/users.txt`](https://github.com/deanbushmiller/Vuln-Assessment-Analyst/blob/master/ARTIFACTS/users.txt) | The cleaned username list Dean's demos use |
 
 ## After class
 
