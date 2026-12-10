@@ -26,7 +26,7 @@ No Kali, no VPN, no installs. When a step needs a terminal (scanning, exploiting
 | 10 | 4:30 | AI changed the game; tell the client | 10 Tell the client |
 | | 4:55 | Your next 30 days | |
 
-25 minutes on, 5 minutes off. Every lab earns badges; the sheet keeps your score (300 points possible).
+25 minutes on, 5 minutes off. Every lab ends with "How well did you do?": you check your sheet against the lab's Done when list.
 
 ## Rules of engagement
 
